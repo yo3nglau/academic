@@ -1,0 +1,29 @@
+baseurl: "/academic/"
+languageCode: "en-us"
+title: "Yang Liu"
+publishDir: "docs"
+enableEmoji: true
+theme: "hugo-xmin"
+
+menu:
+  main:
+    - name: Home
+      url: ""
+      weight: 1
+    - name: Publications
+      url: "publications/"
+      weight: 2
+    - name: Awards
+      url: "awards/"
+      weight: 3
+    - name: Activities
+      url: "activities/"
+      weight: 4
+
+params:
+  footer: "&copy; [Yang Liu](https://github.com/yo3nglau) {Year}"
+
+markup:
+  goldmark:
+    renderer:
+      unsafe: true
