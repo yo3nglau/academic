@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Yang Liu</title>
+    <link>/academic/</link>
+    <description>Recent content on Yang Liu</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <atom:link href="/academic/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Activities</title>
+      <link>/academic/activities/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/academic/activities/</guid>
+      <description>&lt;ul&gt;&#xA;&lt;li&gt;Had an academic visit at University of Cambridge, University of Oxford, Imperial College London, and Cardiff University, &lt;strong&gt;2025.10&lt;/strong&gt;&lt;/li&gt;&#xA;&lt;li&gt;Delivered a speech as a student representative at the welcome meeting of iBHE, SIGS, Tsinghua University, &lt;strong&gt;2025.9&lt;/strong&gt;&lt;/li&gt;&#xA;&lt;li&gt;Had an academic visit at The Hong Kong University of Science and Technology, &lt;strong&gt;2025.3&lt;/strong&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Awards</title>
+      <link>/academic/awards/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/academic/awards/</guid>
+      <description>&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;National Scholarship of China, &lt;strong&gt;2024&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Outstanding Graduate of Shandong Province, &lt;strong&gt;2022&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;National Scholarship of China, &lt;strong&gt;2021&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;National Scholarship of China, &lt;strong&gt;2020&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Publications</title>
+      <link>/academic/publications/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/academic/publications/</guid>
+      <description>&lt;h2 id=&#34;papers&#34;&gt;Papers&lt;/h2&gt;&#xA;&lt;p&gt;[1] &lt;strong&gt;Liu, Y.†&lt;/strong&gt;, Zhao, K.†, Luo, L., Zhang, Z., Qian, Z., Jiang, C., &amp;hellip; &amp;amp; Ji, J. (&lt;strong&gt;2025&lt;/strong&gt;). Diagnosing pathologic myopia by identifying morphologic patterns using ultra widefield images with deep learning. &lt;em&gt;&lt;strong&gt;NPJ Digital Medicine&lt;/strong&gt;&lt;/em&gt;. &lt;a href=&#34;https://doi.org/10.1038/s41746-025-01849-y&#34;&gt;DOI&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;[2] &lt;strong&gt;Liu, Y.&lt;/strong&gt;, Zhong, X., Zhai, S., Du, Z., Gao, Z., Huang, Q., &amp;hellip; &amp;amp; Qin, P. (&lt;strong&gt;2023&lt;/strong&gt;). Prompt-enhanced hierarchical transformer elevating cardiopulmonary resuscitation instruction via temporal action segmentation. &lt;em&gt;&lt;strong&gt;Computers in biology and medicine&lt;/strong&gt;&lt;/em&gt;. &lt;a href=&#34;https://doi.org/10.1016/j.compbiomed.2023.107672&#34;&gt;DOI&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
