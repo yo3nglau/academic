@@ -2,16 +2,16 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>/academic/activities/</loc>
+    <loc>https://yo3nglau.github.io/academic/activities/</loc>
   </url><url>
-    <loc>/academic/awards/</loc>
+    <loc>https://yo3nglau.github.io/academic/categories/</loc>
   </url><url>
-    <loc>/academic/categories/</loc>
+    <loc>https://yo3nglau.github.io/academic/publications/</loc>
   </url><url>
-    <loc>/academic/publications/</loc>
+    <loc>https://yo3nglau.github.io/academic/awards/</loc>
   </url><url>
-    <loc>/academic/tags/</loc>
+    <loc>https://yo3nglau.github.io/academic/tags/</loc>
   </url><url>
-    <loc>/academic/</loc>
+    <loc>https://yo3nglau.github.io/academic/</loc>
   </url>
 </urlset>

@@ -1,8 +1,13 @@
 ---
-title: "Awards"
+title: "Selected Awards"
 ---
 
+## PhD
+
 - National Scholarship of China, **2024**
+
+
+## Undergraduate
 
 - Outstanding Graduate of Shandong Province, **2022**
 

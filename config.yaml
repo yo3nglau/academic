@@ -1,4 +1,4 @@
-baseurl: "/academic/"
+baseurl: "https://yo3nglau.github.io/academic/"
 languageCode: "en-us"
 title: "Yang Liu"
 publishDir: "docs"
@@ -21,7 +21,7 @@ menu:
       weight: 4
 
 params:
-  footer: "&copy; [Yang Liu](https://github.com/yo3nglau) {Year}"
+  footer: "&copy; [yo3nglau](https://github.com/yo3nglau) {Year} | [Hugo](https://gohugo.io/) | [XMin](https://github.com/yihui/hugo-xmin)"
 
 markup:
   goldmark:
